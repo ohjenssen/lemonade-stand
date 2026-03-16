@@ -1,0 +1,32 @@
+/* ------------------------------ Navbar ------------------------------*/
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 32px;
+}
+
+.logo {
+  font-family: 'Story Script', sans-serif;
+  font-size: 24px;
+}
+
+.links-container {
+    display: flex;
+    align-items: center;
+}
+
+.links-container a {
+    margin: 0px 5px;
+    text-decoration: none;
+    color: rgb(66, 66, 240);
+}
+
+.links-container a:hover {
+    text-decoration: underline;
+}
