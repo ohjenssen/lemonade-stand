@@ -1,0 +1,29 @@
+.profits {
+    font-family: 'Story Script', sans-serif;
+    font-size: 32px;
+}
+
+.profits-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 600px;
+    margin-top: 50px;
+}
+
+.btn-container {
+    margin-top: 50px;
+}
+
+.lemon-btn {
+    padding: 16px 32px;
+    margin: 0px 10px;
+    background-color: #0051cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 500;
+}

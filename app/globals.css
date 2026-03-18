@@ -28,3 +28,25 @@ p {
   margin-top: 100px;
 }
 
+.menu-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 50px;
+}
+
+/* Tablets - 2 kolonner */
+@media (max-width: 900px) {
+  .menu-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Mobil - 1 kolonne */
+@media (max-width: 600px) {
+  .menu-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

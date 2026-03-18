@@ -1,17 +1,21 @@
 'use client'
-import { useSelector,  useDispatch } from "react-redux";
-import { increment, decrement, incrementByAmount } from '@/app/store/features/counterSlice';
+import styles from './ProductCard.module.css';
 
-export default function ProductCard(){
-  const count = useSelector((state: any) => state.counter.value);
-  const dispatch = useDispatch();
-
+export default function ProductCard({ drink, onAddToCart }: any) {
   return (
-    <div>
-      <h1>Count: {count}</h1>
-      <button onClick={() => dispatch(increment())}>Increment</button>
-      <button onClick={() => dispatch(decrement())}>Decrement</button>
-      <button onClick={() => dispatch(incrementByAmount(5))}>Increment by 5</button>
+    <div className={styles['product-card']}>
+      <div className={styles['product-image-wrapper']}>
+        <img 
+          src={drink.strDrinkThumb} 
+          alt={drink.strDrink}
+          className={styles['product-image']}
+        />
+      </div>
+
+      <div className={styles['product-content']}>
+        <h3 className={styles['product-title']}>{drink.strDrink}</h3>
+        <button className={styles['add-button']} onClick={onAddToCart}>Legg til i handlekurv</button>
+      </div>
     </div>
   );
 }
