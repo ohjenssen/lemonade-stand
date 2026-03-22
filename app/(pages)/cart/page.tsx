@@ -1,6 +1,7 @@
 'use client'
 import CartItem from "@/app/components/CartItem/CartItem";
 import { useState } from "react";
+import Link from "next/link";
 import { useSelector } from "react-redux";
 
 export default function Cart(){
@@ -29,6 +30,12 @@ export default function Cart(){
             {newCart.map((drink: any) => (
                 <CartItem drink={drink} key={drink.idDrink} />
             ))}
+
+            {newCart.length > 0 &&
+            <div className='checkout-container'>
+              <Link href="/checkout" className="checkout-btn">Go to checkout</Link>
+            </div>
+            }
         </div>
     )
 }

@@ -15,9 +15,12 @@ export const cartSlice = createSlice({
             if(index !== -1){
                 state.value.splice(index, 1);
             }
+        },
+        clearCart: (state) => {
+            state.value = [];
         }
     }
 })
 
-export const { addToCart, increaseQuantity, decreaseQuantity } = cartSlice.actions;
+export const { addToCart, increaseQuantity, decreaseQuantity, clearCart } = cartSlice.actions;
 export default  cartSlice.reducer;

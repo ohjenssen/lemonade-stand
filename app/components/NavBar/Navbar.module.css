@@ -37,3 +37,27 @@
 .links-container a:hover {
     text-decoration: underline;
 }
+
+.cart-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.container-items {
+    position: absolute;
+    top: -12px;
+    right: -10px;
+    min-width: 7px;
+    height: 13px;
+    padding: 0 5px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    color: #0051cc;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+}

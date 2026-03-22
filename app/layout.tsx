@@ -29,12 +29,12 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar /> 
-        <section className="container">
-          <ReduxProvider>
+        <ReduxProvider>
+          <Navbar />
+          <section className="container">
             {children}
-          </ReduxProvider>
-        </section>
+          </section>
+        </ReduxProvider>
       </body>
     </html>
   );

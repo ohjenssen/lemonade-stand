@@ -1,8 +1,7 @@
 'use client'
 import { decreaseQuantity, increaseQuantity } from '@/app/store/features/cartSlice';
 import styles from './CartItem.module.css';
-import { useEffect } from 'react';
-import { UseSelector, useDispatch } from 'react-redux';
+import { useDispatch } from 'react-redux';
 
 export default function CartItem({drink: drink}: any){
     const dispatch = useDispatch();

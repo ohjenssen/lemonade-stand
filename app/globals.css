@@ -35,7 +35,20 @@ p {
   margin-top: 50px;
 }
 
-/* Tablets - 2 kolonner */
+.checkout-container {
+  display: flex;
+  justify-content: center;
+}
+
+.checkout-btn {
+  padding: 16px;
+  background-color: #0051cc;
+  border: none;
+  border-radius: 10px;
+  color: white;
+}
+
+
 @media (max-width: 900px) {
   .menu-section {
     grid-template-columns: repeat(2, 1fr);
